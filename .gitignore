@@ -1,0 +1,27 @@
+# KiCad temporary & backup files
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*.lck
+*.bak
+*.bck
+*.xml
+_autosave-*
+fp-info-cache
+
+# Fabrication outputs (allow inside fabrication/)
+*.gbr
+*.drl
+*.gbrjob
+!fabrication/**
+!**/fabrication/**
+
+# Arduino / Editor / OS clutter
+*.tmp
+*.swp
+*~
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
