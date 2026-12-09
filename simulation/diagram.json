@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "author": "45 IX-G Hardik Rawat",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-breadboard",
+      "id": "bb1",
+      "top": -89.4,
+      "left": 175.6,
+      "attrs": { "color": "#eeefed" }
+    },
+    { "type": "wokwi-arduino-nano", "id": "nano", "top": 148.8, "left": 402.7, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -0.6,
+      "left": 425.4,
+      "rotate": 90,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": -0.6,
+      "left": 579,
+      "rotate": 90,
+      "attrs": { "color": "blue", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn3",
+      "top": -0.6,
+      "left": 703.8,
+      "rotate": 90,
+      "attrs": { "color": "black", "xray": "" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -24.85,
+      "left": 412.8,
+      "attrs": { "value": "10000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -24.85,
+      "left": 566.4,
+      "attrs": { "value": "10000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": -24.85,
+      "left": 691.2,
+      "attrs": { "value": "10000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": -24.85,
+      "left": 288,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -3.6,
+      "left": 330.2,
+      "attrs": { "color": "red", "flip": "1" }
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled1",
+      "top": 243.14,
+      "left": 672.23,
+      "attrs": { "i2cAddress": "0x3c" }
+    },
+    { "type": "chip-max30102", "id": "chip1", "top": 279.42, "left": 504, "attrs": {} }
+  ],
+  "connections": [
+    [ "bb1:17b.h", "bb1:bp.13", "black", [ "v48" ] ],
+    [ "r4:2", "bb1:16b.f", "green", [ "v0" ] ],
+    [ "nano:5V", "bb1:tp.1", "red", [ "v28.8", "h-326.4", "v-316.8", "h20" ] ],
+    [ "nano:GND.1", "bb1:bp.1", "black", [ "v48", "h-393.6" ] ],
+    [ "oled1:SDA", "nano:A4", "green", [ "v-28.8", "h-191.93" ] ],
+    [ "oled1:SCL", "nano:A5", "green", [ "v-19.2", "h0.3" ] ],
+    [ "bb1:10t.d", "nano:12", "purple", [ "v144", "h9.6" ] ],
+    [ "nano:GND.2", "bb1:bp.28", "black", [ "v0" ] ],
+    [ "bb1:45t.b", "nano:3", "cyan", [ "h-115.2" ] ],
+    [ "bb1:58t.b", "nano:4", "cyan", [ "v-19.2", "h-249.6", "v201.6" ] ],
+    [ "r2:1", "bb1:39t.c", "", [ "$bb" ] ],
+    [ "r2:2", "bb1:45t.c", "", [ "$bb" ] ],
+    [ "r3:1", "bb1:52t.c", "", [ "$bb" ] ],
+    [ "r3:2", "bb1:58t.c", "", [ "$bb" ] ],
+    [ "bb1:tp.31", "bb1:39t.b", "red", [ "v0" ] ],
+    [ "bb1:tp.42", "bb1:52t.b", "red", [ "v0" ] ],
+    [ "oled1:GND", "bb1:bp.44", "black", [ "v0" ] ],
+    [ "oled1:VCC", "bb1:tp.50", "red", [ "v-38.4", "h57.75", "v-288" ] ],
+    [ "chip1:SCL", "nano:A5", "green", [ "h0" ] ],
+    [ "chip1:SDA", "nano:A4", "green", [ "h21.01", "v28.8", "h-144" ] ],
+    [ "chip1:VCC", "bb1:tp.4", "red", [ "h0" ] ],
+    [ "chip1:GND", "bb1:bp.6", "black", [ "h0" ] ],
+    [ "led1:A", "bb1:16b.g", "", [ "$bb" ] ],
+    [ "led1:C", "bb1:17b.g", "", [ "$bb" ] ],
+    [ "r1:1", "bb1:23t.c", "", [ "$bb" ] ],
+    [ "r1:2", "bb1:29t.c", "", [ "$bb" ] ],
+    [ "bb1:tp.18", "bb1:23t.b", "red", [ "v48.3", "h-0.8" ] ],
+    [ "btn2:1.l", "bb1:45t.d", "", [ "$bb" ] ],
+    [ "btn2:2.l", "bb1:43t.d", "", [ "$bb" ] ],
+    [ "btn2:1.r", "bb1:45b.i", "", [ "$bb" ] ],
+    [ "btn2:2.r", "bb1:43b.i", "", [ "$bb" ] ],
+    [ "bb1:bp.21", "bb1:27b.j", "black", [ "v0" ] ],
+    [ "bb1:bp.35", "bb1:43b.j", "black", [ "v0" ] ],
+    [ "btn3:1.l", "bb1:58t.d", "", [ "$bb" ] ],
+    [ "btn3:2.l", "bb1:56t.d", "", [ "$bb" ] ],
+    [ "btn3:1.r", "bb1:58b.i", "", [ "$bb" ] ],
+    [ "btn3:2.r", "bb1:56b.i", "", [ "$bb" ] ],
+    [ "btn1:1.l", "bb1:29t.d", "", [ "$bb" ] ],
+    [ "btn1:2.l", "bb1:27t.d", "", [ "$bb" ] ],
+    [ "btn1:1.r", "bb1:29b.i", "", [ "$bb" ] ],
+    [ "btn1:2.r", "bb1:27b.i", "", [ "$bb" ] ],
+    [ "bb1:56b.j", "bb1:bp.46", "black", [ "v9.6", "h9.6" ] ],
+    [ "bb1:29t.b", "nano:2", "cyan", [ "v-9.6", "h48" ] ],
+    [ "r4:1", "bb1:10t.c", "", [ "$bb" ] ],
+    [ "r4:2", "bb1:16t.c", "", [ "$bb" ] ]
+  ],
+  "dependencies": {}
+}

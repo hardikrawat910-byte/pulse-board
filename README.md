@@ -82,7 +82,8 @@ pulse-board/
     ├── diagram.json              Wokwi breadboard & wiring diagram
     ├── libraries.txt             Adafruit GFX & SSD1306 library dependencies
     ├── max30102.chip.json        custom Wokwi chip definition & sliders
-    └── max30102.chip.c           custom Wokwi I²C 0x57 sensor logic
+    ├── max30102.chip.c           custom Wokwi I²C 0x57 sensor logic
+    └── wokwi-project.txt         Wokwi project configuration
 ```
 
 ---
