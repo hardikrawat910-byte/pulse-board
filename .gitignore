@@ -16,6 +16,11 @@ fp-info-cache
 !fabrication/**
 !**/fabrication/**
 
+# Pulse monitor Gerber deliverables (keep duplicate .gbr and .gbrjob ignored)
+!hardware/gerber/*.drl
+hardware/gerber/*.gbr
+hardware/gerber/*.gbrjob
+
 # Arduino / Editor / OS clutter
 *.tmp
 *.swp
